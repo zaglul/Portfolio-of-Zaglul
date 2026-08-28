@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Zaglul Hyder</title>
+<meta name="description" content="Explore Zaglul Hyder's portfolio of projects spanning AI/ML, QA automation, cloud infrastructure, and systems engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animations.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="portfolio">
+
+<nav class="navbar">
+  <div class="container">
+    <a href="../index.html" class="brand">Zaglul<span class="dot">.</span>Hyder</a>
+    <ul class="nav-links">
+      <li><a href="../index.html" data-page="home">Home</a></li>
+      <li><a href="about.html" data-page="about">About</a></li>
+      <li><a href="portfolio.html" data-page="portfolio" class="active">Portfolio</a></li>
+      <li><a href="skills.html" data-page="skills">Skills</a></li>
+      <li><a href="experience.html" data-page="experience">Experience</a></li>
+      <li><a href="resume.html" data-page="resume">Resume</a></li>
+      <li><a href="contact.html" data-page="contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" aria-label="Toggle theme">☀️</button>
+      <a href="contact.html" class="btn btn-primary btn-small">Hire Me</a>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Home</a> / Portfolio</div>
+    <h1>My <span class="text-gradient">Portfolio</span></h1>
+    <p>A selection of projects spanning software QA, AI/ML, cloud infrastructure, and systems engineering.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="search-box">
+      <span>🔍</span>
+      <input type="text" id="project-search" placeholder="Search projects by name, tech, or keyword...">
+    </div>
+
+    <div class="filter-bar" id="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="QA">QA</button>
+      <button class="filter-btn" data-filter="AI/ML">AI/ML</button>
+      <button class="filter-btn" data-filter="Cloud">Cloud</button>
+      <button class="filter-btn" data-filter="Web">Web</button>
+      <button class="filter-btn" data-filter="Systems">Systems</button>
+      <button class="filter-btn" data-filter="Engineering">Engineering</button>
+    </div>
+
+    <div class="grid grid-3" id="project-grid">
+
+      <div class="card project-card reveal" data-tag="QA" data-search="selenium test automation framework java testng jenkins qa software">
+        <div class="project-thumb" data-tag="QA">⚙</div>
+        <h3>Selenium Test Automation Framework</h3>
+        <p class="desc">A modular Java/Selenium regression suite built to replace manual smoke testing, with reusable page objects and parallel execution.</p>
+        <div class="tag-row"><span class="chip">Java</span><span class="chip">Selenium</span><span class="chip">TestNG</span><span class="chip">Jenkins</span></div>
+        <div class="metric-row">
+          <div class="metric"><strong>EDIT_ME</strong>Hours saved / cycle</div>
+          <div class="metric"><strong>EDIT_ME</strong>Test coverage</div>
+        </div>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Role: Lead SDET · Industry: Software/QA · Difficulty: Intermediate</p>
+        <div class="card-links"><a href="#">GitHub →</a></div>
+      </div>
+
+      <div class="card project-card reveal" data-tag="AI/ML" data-search="ml data pipeline model prototype python pandas scikit-learn flask ai machine learning">
+        <div class="project-thumb" data-tag="AI/ML">◈</div>
+        <h3>ML Data Pipeline &amp; Model Prototype</h3>
+        <p class="desc">An end-to-end pipeline that ingests, cleans, and models structured data using Python and scikit-learn, exposed via a lightweight API.</p>
+        <div class="tag-row"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span><span class="chip">Flask</span></div>
+        <div class="metric-row">
+          <div class="metric"><strong>EDIT_ME</strong>Model accuracy</div>
+          <div class="metric"><strong>EDIT_ME</strong>Processing time saved</div>
+        </div>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Role: Solo Developer · Industry: AI/Data · Difficulty: Intermediate</p>
+        <div class="card-links"><a href="#">GitHub →</a></div>
+      </div>
+
+      <div class="card project-card reveal" data-tag="Cloud" data-search="cloud database migration optimization aws postgresql oracle sql infrastructure">
+        <div class="project-thumb" data-tag="Cloud">☁</div>
+        <h3>Cloud Database Migration &amp; Optimization</h3>
+        <p class="desc">Migrated an on-prem Oracle/PostgreSQL workload to AWS, tuning queries and indexing strategy to cut average response time.</p>
+        <div class="tag-row"><span class="chip">AWS</span><span class="chip">PostgreSQL</span><span class="chip">Oracle</span><span class="chip">SQL</span></div>
+        <div class="metric-row">
+          <div class="metric"><strong>EDIT_ME</strong>Latency reduced</div>
+          <div class="metric"><strong>EDIT_ME</strong>Uptime</div>
+        </div>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Role: Infrastructure Lead · Industry: Infrastructure · Difficulty: Advanced</p>
+        <div class="card-links"><a href="#">GitHub →</a></div>
+      </div>
+
+      <div class="card project-card reveal" data-tag="Web" data-search="portfolio website html css javascript responsive dark mode">
+        <div class="project-thumb" data-tag="Web">◇</div>
+        <h3>This Portfolio Website</h3>
+        <p class="desc">A responsive, dark-mode-first portfolio built with vanilla HTML/CSS/JS — no framework overhead, fast load times, fully static.</p>
+        <div class="tag-row"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span></div>
+        <div class="metric-row">
+          <div class="metric"><strong>90+</strong>Lighthouse target</div>
+          <div class="metric"><strong>8</strong>Pages</div>
+        </div>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Role: Designer &amp; Developer · Industry: Personal Brand · Difficulty: Beginner</p>
+        <div class="card-links"><a href="#">GitHub →</a></div>
+      </div>
+
+      <div class="card project-card reveal" data-tag="Systems" data-search="building access control security integration bms cctv elevator property facilities">
+        <div class="project-thumb" data-tag="Systems">⛨</div>
+        <h3>Building Access Control &amp; Security Integration</h3>
+        <p class="desc">Coordinated the integration of access control, CCTV, and elevator control systems across a multi-tenant property.</p>
+        <div class="tag-row"><span class="chip">BMS</span><span class="chip">Access Control</span><span class="chip">Networking</span></div>
+        <div class="metric-row">
+          <div class="metric"><strong>EDIT_ME</strong>Incidents reduced</div>
+        </div>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Role: General Manager · Industry: Property/Facilities · Difficulty: Advanced</p>
+        <div class="card-links"></div>
+      </div>
+
+      <div class="card project-card reveal" data-tag="Engineering" data-search="cnc manufacturing cad design workflow engineering">
+        <div class="project-thumb" data-tag="Engineering">⚒</div>
+        <h3>CNC Manufacturing &amp; CAD Design Workflow</h3>
+        <p class="desc">Designed and machined precision components using CAD modeling and CNC programming for a small-batch manufacturing line.</p>
+        <div class="tag-row"><span class="chip">CAD</span><span class="chip">CNC Programming</span></div>
+        <div class="metric-row">
+          <div class="metric"><strong>EDIT_ME</strong>Scrap rate reduced</div>
+        </div>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Role: Manufacturing Engineer · Industry: Manufacturing · Difficulty: Advanced</p>
+        <div class="card-links"></div>
+      </div>
+
+    </div>
+    <p id="no-results" style="display:none; color:var(--text-muted); text-align:center; padding:40px 0;">No projects match your search/filter.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="brand">Zaglul<span class="dot">.</span>Hyder</a>
+        <p>AI/ML professional and full-stack engineer turning 25+ years of cross-industry experience into modern technical solutions.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="experience.html">Experience</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:jaglulhyder@gmail.com">jaglulhyder@gmail.com</a></li>
+          <li><a href="tel:+14709092242">+1 470 909 2242</a></li>
+          <li>Martin, Tennessee</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Zaglul Hyder. All rights reserved.</span>
+      <span>Built with HTML, CSS &amp; JavaScript</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="../js/utils.js"></script>
+<script src="../js/animations.js"></script>
+<script src="../js/main.js"></script>
+<script>
+  (function () {
+    const cards = Utils.qsa('#project-grid .project-card');
+    const filterBtns = Utils.qsa('.filter-btn');
+    const searchInput = Utils.qs('#project-search');
+    const noResults = Utils.qs('#no-results');
+    let activeFilter = 'all';
+
+    function applyFilters() {
+      const query = searchInput.value.trim().toLowerCase();
+      let visibleCount = 0;
+      cards.forEach((card) => {
+        const matchesFilter = activeFilter === 'all' || card.dataset.tag === activeFilter;
+        const matchesSearch = !query || card.dataset.search.includes(query);
+        const show = matchesFilter && matchesSearch;
+        card.style.display = show ? '' : 'none';
+        if (show) visibleCount++;
+      });
+      noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFilter = btn.dataset.filter;
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener('input', Utils.debounce(applyFilters, 150));
+  })();
+</script>
+</body>
+</html>

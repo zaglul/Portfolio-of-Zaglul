@@ -1,0 +1,108 @@
+[
+  {
+    "id": "qa-automation-framework",
+    "title": "Selenium Test Automation Framework",
+    "tag": "QA",
+    "icon": "⚙",
+    "description": "A modular Java/Selenium regression suite built to replace manual smoke testing, with reusable page objects and parallel execution.",
+    "stack": ["Java", "Selenium", "TestNG", "Jenkins"],
+    "industry": "Software / QA",
+    "type": "Automation",
+    "difficulty": "Intermediate",
+    "featured": true,
+    "metrics": [
+      { "label": "Manual hours saved / cycle", "value": "EDIT_ME" },
+      { "label": "Test coverage", "value": "EDIT_ME" }
+    ],
+    "role": "Lead SDET",
+    "links": { "github": "#", "demo": "", "case_study": "" }
+  },
+  {
+    "id": "ml-data-pipeline",
+    "title": "ML Data Pipeline & Model Prototype",
+    "tag": "AI/ML",
+    "icon": "◈",
+    "description": "An end-to-end pipeline that ingests, cleans, and models structured data using Python and scikit-learn, exposed via a lightweight API.",
+    "stack": ["Python", "Pandas", "scikit-learn", "Flask"],
+    "industry": "AI / Data",
+    "type": "Data Science",
+    "difficulty": "Intermediate",
+    "featured": true,
+    "metrics": [
+      { "label": "Model accuracy", "value": "EDIT_ME" },
+      { "label": "Processing time reduced", "value": "EDIT_ME" }
+    ],
+    "role": "Solo Developer",
+    "links": { "github": "#", "demo": "", "case_study": "" }
+  },
+  {
+    "id": "cloud-db-migration",
+    "title": "Cloud Database Migration & Optimization",
+    "tag": "Cloud",
+    "icon": "☁",
+    "description": "Migrated an on-prem Oracle/PostgreSQL workload to AWS, tuning queries and indexing strategy to cut average response time.",
+    "stack": ["AWS", "PostgreSQL", "Oracle", "SQL"],
+    "industry": "Infrastructure",
+    "type": "Cloud / DevOps",
+    "difficulty": "Advanced",
+    "featured": true,
+    "metrics": [
+      { "label": "Query latency reduced", "value": "EDIT_ME" },
+      { "label": "Uptime", "value": "EDIT_ME" }
+    ],
+    "role": "Infrastructure Lead",
+    "links": { "github": "#", "demo": "", "case_study": "" }
+  },
+  {
+    "id": "portfolio-website",
+    "title": "This Portfolio Website",
+    "tag": "Web",
+    "icon": "◇",
+    "description": "A responsive, dark-mode-first portfolio built with vanilla HTML/CSS/JS — no framework overhead, fast load times, fully static.",
+    "stack": ["HTML5", "CSS3", "JavaScript"],
+    "industry": "Personal Brand",
+    "type": "Web Development",
+    "difficulty": "Beginner",
+    "featured": true,
+    "metrics": [
+      { "label": "Lighthouse target", "value": "90+" },
+      { "label": "Pages", "value": "8" }
+    ],
+    "role": "Designer & Developer",
+    "links": { "github": "#", "demo": "", "case_study": "" }
+  },
+  {
+    "id": "building-access-control",
+    "title": "Building Access Control & Security Integration",
+    "tag": "Systems",
+    "icon": "⛨",
+    "description": "Coordinated the integration of access control, CCTV, and elevator control systems across a multi-tenant property.",
+    "stack": ["BMS", "Access Control", "Networking"],
+    "industry": "Property / Facilities",
+    "type": "Systems Integration",
+    "difficulty": "Advanced",
+    "featured": false,
+    "metrics": [
+      { "label": "Security incidents reduced", "value": "EDIT_ME" }
+    ],
+    "role": "General Manager",
+    "links": { "github": "", "demo": "", "case_study": "" }
+  },
+  {
+    "id": "cnc-manufacturing",
+    "title": "CNC Manufacturing & CAD Design Workflow",
+    "tag": "Engineering",
+    "icon": "⚒",
+    "description": "Designed and machined precision components using CAD modeling and CNC programming for a small-batch manufacturing line.",
+    "stack": ["CAD", "CNC Programming"],
+    "industry": "Manufacturing",
+    "type": "Engineering",
+    "difficulty": "Advanced",
+    "featured": false,
+    "metrics": [
+      { "label": "Scrap rate reduced", "value": "EDIT_ME" }
+    ],
+    "role": "Manufacturing Engineer",
+    "links": { "github": "", "demo": "", "case_study": "" }
+  }
+]

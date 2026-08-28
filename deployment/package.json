@@ -1,0 +1,12 @@
+{
+  "name": "hydersfollio",
+  "version": "1.0.0",
+  "description": "Zaglul Hyder's professional AI/ML & full-stack engineering portfolio website — static HTML/CSS/JS site.",
+  "scripts": {
+    "start": "npx serve .. -l 5500",
+    "serve": "npx serve .. -l 5500"
+  },
+  "author": "Zaglul Hyder <jaglulhyder@gmail.com>",
+  "license": "UNLICENSED",
+  "private": true
+}

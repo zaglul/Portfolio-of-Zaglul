@@ -1,0 +1,18 @@
+{
+  "siteName": "Hyder's Portfolio",
+  "domain": "zaglulhyder.com",
+  "owner": "Zaglul Hyder",
+  "email": "jaglulhyder@gmail.com",
+  "hosting": {
+    "recommended": "Netlify",
+    "alternatives": ["GitHub Pages", "Vercel", "Traditional web hosting"]
+  },
+  "analytics": {
+    "provider": "Google Analytics 4",
+    "measurementId": "EDIT_ME — G-XXXXXXXXXX"
+  },
+  "contactForm": {
+    "backend": "NOT_CONFIGURED",
+    "suggestedOptions": ["Formspree", "Netlify Forms", "Custom API endpoint"]
+  }
+}

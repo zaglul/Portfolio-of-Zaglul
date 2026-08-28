@@ -1,0 +1,57 @@
+{
+  "categories": [
+    {
+      "name": "AI / Machine Learning",
+      "skills": [
+        { "name": "Python for ML/Data", "level": 78 },
+        { "name": "Data Analysis & Pandas", "level": 80 },
+        { "name": "ML Fundamentals", "level": 65 },
+        { "name": "Prompt Engineering / LLM Tooling", "level": 70 }
+      ]
+    },
+    {
+      "name": "Backend Development",
+      "skills": [
+        { "name": "Java", "level": 85 },
+        { "name": "Python", "level": 82 },
+        { "name": "SQL", "level": 88 },
+        { "name": "REST API Design", "level": 75 }
+      ]
+    },
+    {
+      "name": "Testing & QA",
+      "skills": [
+        { "name": "Selenium WebDriver", "level": 90 },
+        { "name": "SDET / Test Automation", "level": 88 },
+        { "name": "Manual & Regression QA", "level": 92 },
+        { "name": "Test Planning & Strategy", "level": 85 }
+      ]
+    },
+    {
+      "name": "Cloud & Infrastructure",
+      "skills": [
+        { "name": "AWS (EC2, S3, RDS)", "level": 74 },
+        { "name": "Oracle Database", "level": 80 },
+        { "name": "PostgreSQL", "level": 82 },
+        { "name": "Windows Server / Network Admin", "level": 85 }
+      ]
+    },
+    {
+      "name": "DevOps & Tools",
+      "skills": [
+        { "name": "Git / Version Control", "level": 85 },
+        { "name": "CI/CD Pipelines", "level": 68 },
+        { "name": "Jira / Test Management", "level": 88 }
+      ]
+    },
+    {
+      "name": "Leadership & Soft Skills",
+      "skills": [
+        { "name": "Team & Operations Leadership", "level": 95 },
+        { "name": "Cross-functional Project Coordination", "level": 92 },
+        { "name": "Vendor & Stakeholder Management", "level": 90 },
+        { "name": "Mentoring & Training", "level": 88 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "role": "QA Engineer / SDET",
+    "org": "EDIT_ME — Company Name",
+    "period": "2019 — Present",
+    "location": "Remote / Onsite",
+    "achievements": [
+      "Built and maintained Selenium/Java automation suites to replace manual regression testing.",
+      "Partnered with development teams to embed QA earlier in the sprint cycle.",
+      "Authored test plans and strategy documents for new feature releases.",
+      "Mentored junior QA staff on automation best practices."
+    ],
+    "tech": ["Java", "Python", "Selenium", "SQL", "Jira"]
+  },
+  {
+    "role": "IT Systems / Database Administrator",
+    "org": "EDIT_ME — Company Name",
+    "period": "2014 — 2019",
+    "location": "Onsite",
+    "achievements": [
+      "Administered Oracle and PostgreSQL databases supporting core business applications.",
+      "Managed Windows Server infrastructure and network administration for the office environment.",
+      "Began hands-on AWS work migrating select workloads to the cloud.",
+      "Coordinated with vendors on infrastructure upgrades and security patching."
+    ],
+    "tech": ["Oracle", "PostgreSQL", "AWS", "Windows Server", "Networking"]
+  },
+  {
+    "role": "General Manager — Property & Facilities Operations",
+    "org": "EDIT_ME — Company Name",
+    "period": "2008 — 2014",
+    "location": "Onsite",
+    "achievements": [
+      "Directed day-to-day operations across property management, security, and building systems.",
+      "Oversaw integration of access control, CCTV, and elevator/BMS systems.",
+      "Led cross-functional teams and managed vendor relationships and budgets.",
+      "Implemented process improvements that reduced operational incidents."
+    ],
+    "tech": ["Building Management Systems", "Access Control", "Vendor Management"]
+  },
+  {
+    "role": "Project Coordinator — Civil & Electrical Power Systems",
+    "org": "EDIT_ME — Company Name",
+    "period": "2001 — 2008",
+    "location": "Onsite",
+    "achievements": [
+      "Coordinated civil construction projects alongside electrical power systems installation.",
+      "Managed schedules, contractors, and compliance documentation.",
+      "Served as liaison between engineering, construction crews, and client stakeholders."
+    ],
+    "tech": ["Electrical Power Systems", "Civil Construction", "Project Coordination"]
+  },
+  {
+    "role": "Manufacturing Engineer (CNC / CAD)",
+    "org": "EDIT_ME — Company Name",
+    "period": "1999 — 2001",
+    "location": "Onsite",
+    "achievements": [
+      "Designed components in CAD and programmed CNC machinery for production runs.",
+      "Worked closely with quality control to reduce defect and scrap rates.",
+      "Built foundational engineering discipline that carried into later technical roles."
+    ],
+    "tech": ["CAD", "CNC Programming", "Manufacturing"]
+  }
+]
